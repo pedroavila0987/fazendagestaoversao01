@@ -1,0 +1,2430 @@
+{
+ "plano": {
+  "lavoura-soja": {
+   "area": "Lavoura",
+   "arq": false,
+   "id": "lavoura-soja",
+   "natureza": "Despesa",
+   "nome": "Soja",
+   "ordem": 1,
+   "subs": [
+    {
+     "arq": false,
+     "id": "lavoura-soja.sementes",
+     "nome": "Sementes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.tratamento-de-sementes",
+     "nome": "Tratamento de sementes"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.inoculantes-e-co-inoculantes",
+     "nome": "Inoculantes e co-inoculantes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.fertilizantes-de-base",
+     "nome": "Fertilizantes de base"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.adubacao-de-cobertura",
+     "nome": "Adubação de cobertura"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.calcario-gesso-e-corretivos",
+     "nome": "Calcário, gesso e corretivos"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.micronutrientes",
+     "nome": "Micronutrientes"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.herbicidas-de-pre-plantio-pre-emergencia-e-pos-emergencia",
+     "nome": "Herbicidas de pré-plantio, pré-emergência e pós-emergência"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.fungicidas",
+     "nome": "Fungicidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.inseticidas",
+     "nome": "Inseticidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.acaricidas",
+     "nome": "Acaricidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.nematicidas",
+     "nome": "Nematicidas"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.adjuvantes-oleos-agricolas-e-espalhantes",
+     "nome": "Adjuvantes, óleos agrícolas e espalhantes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.reguladores-de-crescimento",
+     "nome": "Reguladores de crescimento"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.aplicacoes-terrestres-e-aereas",
+     "nome": "Aplicações terrestres e aéreas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.monitoramento-de-pragas",
+     "nome": "Monitoramento de pragas"
+    },
+    {
+     "arq": true,
+     "id": "lavoura-soja.analises-de-solo-e-foliares",
+     "nome": "Análises de solo e foliares"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.plantio",
+     "nome": "Plantio"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.pulverizacao",
+     "nome": "Pulverização"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.colheita",
+     "nome": "Colheita"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.transporte-da-producao",
+     "nome": "Transporte da produção"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.secagem",
+     "nome": "Secagem"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.armazenagem",
+     "nome": "Armazenagem"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.classificacao-de-graos",
+     "nome": "Classificação de grãos"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-soja.taxas-de-comercializacao",
+     "nome": "Taxas de comercialização"
+    },
+    {
+     "id": "lavoura-soja.inoculantes",
+     "nome": "Inoculantes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.co-inoculantes",
+     "nome": "Co-inoculantes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.calcario",
+     "nome": "Calcário",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.gesso-agricola",
+     "nome": "Gesso agrícola",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.corretivos-de-solo",
+     "nome": "Corretivos de solo",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.herbicidas-pre-plantio",
+     "nome": "Herbicidas pré-plantio",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.herbicidas-pre-emergentes",
+     "nome": "Herbicidas pré-emergentes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.herbicidas-pos-emergentes",
+     "nome": "Herbicidas pós-emergentes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.adjuvantes",
+     "nome": "Adjuvantes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.oleos-agricolas",
+     "nome": "Óleos agrícolas",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.espalhantes",
+     "nome": "Espalhantes",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.aplicacoes-terrestres",
+     "nome": "Aplicações terrestres",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.aplicacoes-aereas",
+     "nome": "Aplicações aéreas",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.analises-de-solo",
+     "nome": "Análises de solo",
+     "arq": false
+    },
+    {
+     "id": "lavoura-soja.analises-foliares",
+     "nome": "Análises foliares",
+     "arq": false
+    }
+   ]
+  },
+  "lavoura-milho": {
+   "area": "Lavoura",
+   "arq": false,
+   "id": "lavoura-milho",
+   "natureza": "Despesa",
+   "nome": "Milho",
+   "ordem": 2,
+   "subs": [
+    {
+     "arq": false,
+     "id": "lavoura-milho.sementes",
+     "nome": "Sementes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.tratamento-de-sementes",
+     "nome": "Tratamento de sementes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.fertilizantes",
+     "nome": "Fertilizantes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.adubacao-nitrogenada",
+     "nome": "Adubação nitrogenada"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.ureia",
+     "nome": "Ureia"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.map",
+     "nome": "MAP"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.kcl",
+     "nome": "KCl"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.micronutrientes",
+     "nome": "Micronutrientes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.herbicidas",
+     "nome": "Herbicidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.fungicidas",
+     "nome": "Fungicidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.inseticidas-e-controle-de-pragas",
+     "nome": "Inseticidas e controle de pragas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.aplicacoes",
+     "nome": "Aplicações"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.plantio",
+     "nome": "Plantio"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.pulverizacao",
+     "nome": "Pulverização"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.colheita",
+     "nome": "Colheita"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.frete",
+     "nome": "Frete"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.secagem",
+     "nome": "Secagem"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-milho.armazenagem",
+     "nome": "Armazenagem"
+    }
+   ]
+  },
+  "lavoura-pastagens-e-cobertura": {
+   "area": "Lavoura",
+   "arq": false,
+   "id": "lavoura-pastagens-e-cobertura",
+   "natureza": "Despesa",
+   "nome": "Pastagens e cobertura",
+   "ordem": 3,
+   "subs": [
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.milheto",
+     "nome": "Milheto"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.braquiaria",
+     "nome": "Braquiária"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.aveia",
+     "nome": "Aveia"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.capins-e-outras-forrageiras",
+     "nome": "Capins e outras forrageiras"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.sementes",
+     "nome": "Sementes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.fertilizantes",
+     "nome": "Fertilizantes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.herbicidas",
+     "nome": "Herbicidas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.preparo-do-solo",
+     "nome": "Preparo do solo"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.plantio",
+     "nome": "Plantio"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.rocada",
+     "nome": "Roçada"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.manejo",
+     "nome": "Manejo"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.recuperacao-de-pastagens",
+     "nome": "Recuperação de pastagens"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.cercas",
+     "nome": "Cercas"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.bebedouros",
+     "nome": "Bebedouros"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-pastagens-e-cobertura.distribuicao-de-agua",
+     "nome": "Distribuição de água"
+    }
+   ]
+  },
+  "lavoura-servicos-agricolas": {
+   "area": "Lavoura",
+   "arq": false,
+   "id": "lavoura-servicos-agricolas",
+   "natureza": "Despesa",
+   "nome": "Serviços agrícolas",
+   "ordem": 4,
+   "subs": [
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.terceirizacao-de-plantio",
+     "nome": "Terceirização de plantio"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.terceirizacao-de-colheita",
+     "nome": "Terceirização de colheita"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.pulverizacao-terceirizada",
+     "nome": "Pulverização terceirizada"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.distribuicao-de-fertilizantes",
+     "nome": "Distribuição de fertilizantes"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.transporte-interno",
+     "nome": "Transporte interno"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.assistencia-agronomica",
+     "nome": "Assistência agronômica"
+    },
+    {
+     "arq": false,
+     "id": "lavoura-servicos-agricolas.consultoria-tecnica",
+     "nome": "Consultoria técnica"
+    }
+   ]
+  },
+  "pecuaria-compra-de-animais": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-compra-de-animais",
+   "natureza": "Despesa",
+   "nome": "Compra de animais",
+   "ordem": 5,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.terneiros",
+     "nome": "Terneiros"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.novilhas",
+     "nome": "Novilhas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.garrotes",
+     "nome": "Garrotes"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.bois-magros",
+     "nome": "Bois magros"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.vacas",
+     "nome": "Vacas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.touros",
+     "nome": "Touros"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.frete-de-compra",
+     "nome": "Frete de compra"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.comissao",
+     "nome": "Comissão"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-compra-de-animais.taxas-e-documentacao",
+     "nome": "Taxas e documentação"
+    }
+   ]
+  },
+  "pecuaria-alimentacao": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-alimentacao",
+   "natureza": "Despesa",
+   "nome": "Alimentação",
+   "ordem": 6,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.pastagem",
+     "nome": "Pastagem"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.silagem",
+     "nome": "Silagem"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.feno",
+     "nome": "Feno"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.milho",
+     "nome": "Milho"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.racao",
+     "nome": "Ração"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.farelo-de-soja",
+     "nome": "Farelo de soja"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.nucleo-mineral",
+     "nome": "Núcleo mineral"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.sal-mineral",
+     "nome": "Sal mineral"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.sal-proteinado",
+     "nome": "Sal proteinado"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.suplementacao",
+     "nome": "Suplementação"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.concentrados",
+     "nome": "Concentrados"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-alimentacao.suplementacao-de-seca",
+     "nome": "Suplementação de seca"
+    }
+   ]
+  },
+  "pecuaria-sanidade": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-sanidade",
+   "natureza": "Despesa",
+   "nome": "Sanidade",
+   "ordem": 7,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.vacinas",
+     "nome": "Vacinas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.vermifugos",
+     "nome": "Vermífugos"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.antiparasitarios",
+     "nome": "Antiparasitários"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.carrapaticidas",
+     "nome": "Carrapaticidas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.mosquicidas",
+     "nome": "Mosquicidas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.antibioticos",
+     "nome": "Antibióticos"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.anti-inflamatorios",
+     "nome": "Anti-inflamatórios"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.outros-medicamentos",
+     "nome": "Outros medicamentos"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.materiais-veterinarios",
+     "nome": "Materiais veterinários"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.consultas-veterinarias",
+     "nome": "Consultas veterinárias"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-sanidade.exames-laboratoriais",
+     "nome": "Exames laboratoriais"
+    }
+   ]
+  },
+  "pecuaria-manejo": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-manejo",
+   "natureza": "Despesa",
+   "nome": "Manejo",
+   "ordem": 8,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.castracao",
+     "nome": "Castração"
+    },
+    {
+     "arq": true,
+     "id": "pecuaria-manejo.identificacao-e-brincos",
+     "nome": "Identificação e brincos"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.pesagem",
+     "nome": "Pesagem"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.apartacao",
+     "nome": "Apartação"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.inseminacao",
+     "nome": "Inseminação"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.reproducao",
+     "nome": "Reprodução"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.manejo-de-pastagens",
+     "nome": "Manejo de pastagens"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-manejo.mao-de-obra",
+     "nome": "Mão de obra"
+    },
+    {
+     "arq": true,
+     "id": "pecuaria-manejo.servicos-de-curral-tronco-e-balanca",
+     "nome": "Serviços de curral, tronco e balança"
+    },
+    {
+     "id": "pecuaria-manejo.identificacao",
+     "nome": "Identificação",
+     "arq": false
+    },
+    {
+     "id": "pecuaria-manejo.brincos",
+     "nome": "Brincos",
+     "arq": false
+    },
+    {
+     "id": "pecuaria-manejo.curral",
+     "nome": "Curral",
+     "arq": false
+    },
+    {
+     "id": "pecuaria-manejo.tronco",
+     "nome": "Tronco",
+     "arq": false
+    },
+    {
+     "id": "pecuaria-manejo.balanca",
+     "nome": "Balança",
+     "arq": false
+    }
+   ]
+  },
+  "pecuaria-estrutura-pecuaria": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-estrutura-pecuaria",
+   "natureza": "Despesa",
+   "nome": "Estrutura pecuária",
+   "ordem": 9,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.cercas",
+     "nome": "Cercas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.arames",
+     "nome": "Arames"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.mouroes",
+     "nome": "Mourões"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.porteiras",
+     "nome": "Porteiras"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.bebedouros",
+     "nome": "Bebedouros"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.caixas-d-agua",
+     "nome": "Caixas d'água"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.bombas",
+     "nome": "Bombas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.cochos",
+     "nome": "Cochos"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.saleiros",
+     "nome": "Saleiros"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-estrutura-pecuaria.manutencao-de-mangueiras",
+     "nome": "Manutenção de mangueiras"
+    }
+   ]
+  },
+  "pecuaria-comercializacao-de-animais": {
+   "area": "Pecuária",
+   "arq": false,
+   "id": "pecuaria-comercializacao-de-animais",
+   "natureza": "Despesa",
+   "nome": "Comercialização de animais",
+   "ordem": 10,
+   "subs": [
+    {
+     "arq": false,
+     "id": "pecuaria-comercializacao-de-animais.frete-de-venda",
+     "nome": "Frete de venda"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-comercializacao-de-animais.comissao",
+     "nome": "Comissão"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-comercializacao-de-animais.taxas",
+     "nome": "Taxas"
+    },
+    {
+     "arq": false,
+     "id": "pecuaria-comercializacao-de-animais.impostos-e-documentos-da-operacao",
+     "nome": "Impostos e documentos da operação"
+    }
+   ]
+  },
+  "maquinas-tratores": {
+   "area": "Máquinas e implementos",
+   "arq": false,
+   "id": "maquinas-tratores",
+   "natureza": "Despesa",
+   "nome": "Tratores",
+   "ordem": 11,
+   "subs": [
+    {
+     "arq": false,
+     "id": "maquinas-tratores.manutencao-preventiva",
+     "nome": "Manutenção preventiva"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.manutencao-corretiva",
+     "nome": "Manutenção corretiva"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.oleo-do-motor",
+     "nome": "Óleo do motor"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.oleo-hidraulico",
+     "nome": "Óleo hidráulico"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.oleo-de-transmissao",
+     "nome": "Óleo de transmissão"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.filtros",
+     "nome": "Filtros"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.correias",
+     "nome": "Correias"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.mangueiras",
+     "nome": "Mangueiras"
+    },
+    {
+     "arq": true,
+     "id": "maquinas-tratores.pneus-e-camaras",
+     "nome": "Pneus e câmaras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.graxas",
+     "nome": "Graxas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.rolamentos",
+     "nome": "Rolamentos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.pecas",
+     "nome": "Peças"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.mao-de-obra",
+     "nome": "Mão de obra"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.revisoes",
+     "nome": "Revisões"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.consertos",
+     "nome": "Consertos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-tratores.lavagem",
+     "nome": "Lavagem"
+    },
+    {
+     "id": "maquinas-tratores.diesel",
+     "nome": "Diesel",
+     "arq": false
+    },
+    {
+     "id": "maquinas-tratores.pneus",
+     "nome": "Pneus",
+     "arq": false
+    },
+    {
+     "id": "maquinas-tratores.camaras",
+     "nome": "Câmaras",
+     "arq": false
+    }
+   ]
+  },
+  "maquinas-colheitadeiras": {
+   "area": "Máquinas e implementos",
+   "arq": false,
+   "id": "maquinas-colheitadeiras",
+   "natureza": "Despesa",
+   "nome": "Colheitadeiras",
+   "ordem": 12,
+   "subs": [
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.plataformas",
+     "nome": "Plataformas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.facas",
+     "nome": "Facas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.correntes",
+     "nome": "Correntes"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.correias",
+     "nome": "Correias"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.rolamentos",
+     "nome": "Rolamentos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.peneiras",
+     "nome": "Peneiras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.concavos",
+     "nome": "Côncavos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.elevadores",
+     "nome": "Elevadores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.filtros",
+     "nome": "Filtros"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.oleos",
+     "nome": "Óleos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.graxas",
+     "nome": "Graxas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.pneus",
+     "nome": "Pneus"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.reparos",
+     "nome": "Reparos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.revisoes",
+     "nome": "Revisões"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-colheitadeiras.mao-de-obra",
+     "nome": "Mão de obra"
+    }
+   ]
+  },
+  "maquinas-plantadeiras": {
+   "area": "Máquinas e implementos",
+   "arq": false,
+   "id": "maquinas-plantadeiras",
+   "natureza": "Despesa",
+   "nome": "Plantadeiras",
+   "ordem": 13,
+   "subs": [
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.discos",
+     "nome": "Discos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.rodinhas",
+     "nome": "Rodinhas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.sulcadores",
+     "nome": "Sulcadores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.linhas",
+     "nome": "Linhas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.dosadores",
+     "nome": "Dosadores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.catracas",
+     "nome": "Catracas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.correntes",
+     "nome": "Correntes"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.correias",
+     "nome": "Correias"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.rolamentos",
+     "nome": "Rolamentos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.mangueiras",
+     "nome": "Mangueiras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.sensores",
+     "nome": "Sensores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-plantadeiras.manutencao",
+     "nome": "Manutenção"
+    }
+   ]
+  },
+  "maquinas-pulverizadores": {
+   "area": "Máquinas e implementos",
+   "arq": false,
+   "id": "maquinas-pulverizadores",
+   "natureza": "Despesa",
+   "nome": "Pulverizadores",
+   "ordem": 14,
+   "subs": [
+    {
+     "arq": true,
+     "id": "maquinas-pulverizadores.pontas-e-bicos",
+     "nome": "Pontas e bicos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.filtros",
+     "nome": "Filtros"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.mangueiras",
+     "nome": "Mangueiras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.bombas",
+     "nome": "Bombas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.barras",
+     "nome": "Barras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.valvulas",
+     "nome": "Válvulas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.sensores",
+     "nome": "Sensores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-pulverizadores.manutencao",
+     "nome": "Manutenção"
+    },
+    {
+     "id": "maquinas-pulverizadores.pontas",
+     "nome": "Pontas",
+     "arq": false
+    },
+    {
+     "id": "maquinas-pulverizadores.bicos",
+     "nome": "Bicos",
+     "arq": false
+    }
+   ]
+  },
+  "maquinas-outros-implementos": {
+   "area": "Máquinas e implementos",
+   "arq": false,
+   "id": "maquinas-outros-implementos",
+   "natureza": "Despesa",
+   "nome": "Outros implementos",
+   "ordem": 15,
+   "subs": [
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.distribuidores",
+     "nome": "Distribuidores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.carretas",
+     "nome": "Carretas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.grades",
+     "nome": "Grades"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.arados",
+     "nome": "Arados"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.rocadeiras",
+     "nome": "Roçadeiras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.enxadas-rotativas",
+     "nome": "Enxadas rotativas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.niveladoras",
+     "nome": "Niveladoras"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.subsoladores",
+     "nome": "Subsoladores"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.guinchos",
+     "nome": "Guinchos"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.conchas",
+     "nome": "Conchas"
+    },
+    {
+     "arq": false,
+     "id": "maquinas-outros-implementos.pecas-e-consertos",
+     "nome": "Peças e consertos"
+    }
+   ]
+  },
+  "combustiveis-e-lubrificantes": {
+   "area": "Combustíveis e lubrificantes",
+   "arq": false,
+   "id": "combustiveis-e-lubrificantes",
+   "natureza": "Despesa",
+   "nome": "Combustíveis e lubrificantes",
+   "ordem": 16,
+   "subs": [
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.diesel-s10",
+     "nome": "Diesel S10"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.diesel-s500",
+     "nome": "Diesel S500"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.gasolina",
+     "nome": "Gasolina"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.etanol",
+     "nome": "Etanol"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.arla-32",
+     "nome": "Arla 32"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.oleo-de-motor",
+     "nome": "Óleo de motor"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.oleo-hidraulico",
+     "nome": "Óleo hidráulico"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.oleo-de-transmissao",
+     "nome": "Óleo de transmissão"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.oleo-de-engrenagem",
+     "nome": "Óleo de engrenagem"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.graxa",
+     "nome": "Graxa"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.fluido-de-freio",
+     "nome": "Fluido de freio"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.fluido-de-arrefecimento",
+     "nome": "Fluido de arrefecimento"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.aditivos",
+     "nome": "Aditivos"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.filtros-de-combustivel",
+     "nome": "Filtros de combustível"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.filtros-de-oleo",
+     "nome": "Filtros de óleo"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.filtros-de-ar",
+     "nome": "Filtros de ar"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.armazenamento-de-combustivel",
+     "nome": "Armazenamento de combustível"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.transporte-de-combustivel",
+     "nome": "Transporte de combustível"
+    },
+    {
+     "arq": false,
+     "id": "combustiveis-e-lubrificantes.perdas-e-ajustes-de-estoque",
+     "nome": "Perdas e ajustes de estoque"
+    },
+    {
+     "id": "combustiveis-e-lubrificantes.oleo-15w40",
+     "nome": "Óleo 15W40",
+     "arq": false
+    }
+   ]
+  },
+  "funcionarios-e-mao-de-obra": {
+   "area": "Funcionários e mão de obra",
+   "arq": false,
+   "id": "funcionarios-e-mao-de-obra",
+   "natureza": "Despesa",
+   "nome": "Funcionários e mão de obra",
+   "ordem": 17,
+   "subs": [
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.salarios",
+     "nome": "Salários"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.diarias",
+     "nome": "Diárias"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.horas-extras",
+     "nome": "Horas extras"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.ferias",
+     "nome": "Férias"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.decimo-terceiro",
+     "nome": "Décimo terceiro"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.inss-e-encargos",
+     "nome": "INSS e encargos"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.fgts",
+     "nome": "FGTS"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.rescisoes",
+     "nome": "Rescisões"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.alimentacao",
+     "nome": "Alimentação"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.hospedagem",
+     "nome": "Hospedagem"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.transporte",
+     "nome": "Transporte"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.uniformes",
+     "nome": "Uniformes"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.botinas",
+     "nome": "Botinas"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.luvas",
+     "nome": "Luvas"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.epis",
+     "nome": "EPIs"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.treinamentos",
+     "nome": "Treinamentos"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.cursos",
+     "nome": "Cursos"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.exames-ocupacionais",
+     "nome": "Exames ocupacionais"
+    },
+    {
+     "arq": false,
+     "id": "funcionarios-e-mao-de-obra.servicos-terceirizados",
+     "nome": "Serviços terceirizados"
+    },
+    {
+     "id": "funcionarios-e-mao-de-obra.refeicoes-durante-a-safra",
+     "nome": "Refeições durante a safra",
+     "arq": false
+    }
+   ]
+  },
+  "despesas-administrativas": {
+   "area": "Despesas administrativas",
+   "arq": false,
+   "id": "despesas-administrativas",
+   "natureza": "Despesa",
+   "nome": "Despesas administrativas",
+   "ordem": 18,
+   "subs": [
+    {
+     "arq": false,
+     "id": "despesas-administrativas.energia-eletrica",
+     "nome": "Energia elétrica"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.agua",
+     "nome": "Água"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.internet",
+     "nome": "Internet"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.telefone",
+     "nome": "Telefone"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.material-de-escritorio",
+     "nome": "Material de escritório"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.impressoes",
+     "nome": "Impressões"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.papelaria",
+     "nome": "Papelaria"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.contabilidade",
+     "nome": "Contabilidade"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.honorarios",
+     "nome": "Honorários"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.consultoria",
+     "nome": "Consultoria"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.sistemas-e-softwares",
+     "nome": "Sistemas e softwares"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.assinaturas",
+     "nome": "Assinaturas"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.tarifas-bancarias",
+     "nome": "Tarifas bancárias"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.correios",
+     "nome": "Correios"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.cartorios",
+     "nome": "Cartórios"
+    },
+    {
+     "arq": false,
+     "id": "despesas-administrativas.despesas-juridicas",
+     "nome": "Despesas jurídicas"
+    },
+    {
+     "id": "despesas-administrativas.taxas-de-transferencia",
+     "nome": "Taxas de transferência",
+     "arq": false
+    }
+   ]
+  },
+  "impostos-taxas-e-documentacao": {
+   "area": "Impostos, taxas e documentação",
+   "arq": false,
+   "id": "impostos-taxas-e-documentacao",
+   "natureza": "Despesa",
+   "nome": "Impostos, taxas e documentação",
+   "ordem": 19,
+   "subs": [
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.itr",
+     "nome": "ITR"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.ipva",
+     "nome": "IPVA"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.icms",
+     "nome": "ICMS"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.imposto-de-renda",
+     "nome": "Imposto de renda"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.contribuicoes-previdenciarias",
+     "nome": "Contribuições previdenciárias"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.funrural",
+     "nome": "FUNRURAL"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.taxas-ambientais",
+     "nome": "Taxas ambientais"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.licencas",
+     "nome": "Licenças"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.documentacao-de-veiculos",
+     "nome": "Documentação de veículos"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.documentacao-de-maquinas",
+     "nome": "Documentação de máquinas"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.taxas-de-cartorio",
+     "nome": "Taxas de cartório"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.certidoes",
+     "nome": "Certidões"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.registros-rurais",
+     "nome": "Registros rurais"
+    },
+    {
+     "arq": false,
+     "id": "impostos-taxas-e-documentacao.seguros-obrigatorios",
+     "nome": "Seguros obrigatórios"
+    }
+   ]
+  },
+  "propriedades-e-infraestrutura": {
+   "area": "Propriedades e infraestrutura",
+   "arq": false,
+   "id": "propriedades-e-infraestrutura",
+   "natureza": "Despesa",
+   "nome": "Propriedades e infraestrutura",
+   "ordem": 20,
+   "subs": [
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.manutencao-de-galpoes",
+     "nome": "Manutenção de galpões"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.construcoes",
+     "nome": "Construções"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.reformas",
+     "nome": "Reformas"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.telhados",
+     "nome": "Telhados"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.portoes",
+     "nome": "Portões"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.cercas",
+     "nome": "Cercas"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.estradas-internas",
+     "nome": "Estradas internas"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.pontes",
+     "nome": "Pontes"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.bueiros",
+     "nome": "Bueiros"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.drenagem",
+     "nome": "Drenagem"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.pocos",
+     "nome": "Poços"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.bombas-de-agua",
+     "nome": "Bombas de água"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.caixas-d-agua",
+     "nome": "Caixas d'água"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.instalacoes-eletricas",
+     "nome": "Instalações elétricas"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.iluminacao",
+     "nome": "Iluminação"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.cameras",
+     "nome": "Câmeras"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.sistemas-de-seguranca",
+     "nome": "Sistemas de segurança"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.limpeza",
+     "nome": "Limpeza"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.jardinagem",
+     "nome": "Jardinagem"
+    },
+    {
+     "arq": false,
+     "id": "propriedades-e-infraestrutura.pintura",
+     "nome": "Pintura"
+    }
+   ]
+  },
+  "transporte-e-veiculos": {
+   "area": "Transporte e veículos",
+   "arq": false,
+   "id": "transporte-e-veiculos",
+   "natureza": "Despesa",
+   "nome": "Transporte e veículos",
+   "ordem": 21,
+   "subs": [
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.caminhoes",
+     "nome": "Caminhões"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.caminhonetes",
+     "nome": "Caminhonetes"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.carros",
+     "nome": "Carros"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.motocicletas",
+     "nome": "Motocicletas"
+    },
+    {
+     "arq": true,
+     "id": "transporte-e-veiculos.combustivel",
+     "nome": "Combustível"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.pneus",
+     "nome": "Pneus"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.oleos",
+     "nome": "Óleos"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.filtros",
+     "nome": "Filtros"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.manutencao",
+     "nome": "Manutenção"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.seguro",
+     "nome": "Seguro"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.ipva",
+     "nome": "IPVA"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.licenciamento",
+     "nome": "Licenciamento"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.pedagios",
+     "nome": "Pedágios"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.fretes",
+     "nome": "Fretes"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.guincho",
+     "nome": "Guincho"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.lavagem",
+     "nome": "Lavagem"
+    },
+    {
+     "arq": false,
+     "id": "transporte-e-veiculos.estacionamento",
+     "nome": "Estacionamento"
+    },
+    {
+     "id": "transporte-e-veiculos.diesel",
+     "nome": "Diesel",
+     "arq": false
+    },
+    {
+     "id": "transporte-e-veiculos.gasolina",
+     "nome": "Gasolina",
+     "arq": false
+    }
+   ]
+  },
+  "financeiro-bancario-e-credito": {
+   "area": "Financeiro, bancário e crédito",
+   "arq": false,
+   "id": "financeiro-bancario-e-credito",
+   "natureza": "Despesa",
+   "nome": "Financeiro, bancário e crédito",
+   "ordem": 22,
+   "subs": [
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-custeio",
+     "nome": "Juros de custeio"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-investimento",
+     "nome": "Juros de investimento"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-financiamento-de-maquinas",
+     "nome": "Juros de financiamento de máquinas"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-financiamento-de-veiculos",
+     "nome": "Juros de financiamento de veículos"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-credito-rural",
+     "nome": "Juros de crédito rural"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.juros-de-cpr",
+     "nome": "Juros de CPR"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.tarifas-bancarias",
+     "nome": "Tarifas bancárias"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.iof",
+     "nome": "IOF"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.multas-por-atraso",
+     "nome": "Multas por atraso"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.renegociacoes",
+     "nome": "Renegociações"
+    },
+    {
+     "arq": false,
+     "id": "financeiro-bancario-e-credito.despesas-de-cobranca",
+     "nome": "Despesas de cobrança"
+    }
+   ]
+  },
+  "seguros-e-protecao": {
+   "area": "Seguros e proteção",
+   "arq": false,
+   "id": "seguros-e-protecao",
+   "natureza": "Despesa",
+   "nome": "Seguros e proteção",
+   "ordem": 23,
+   "subs": [
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-agricola",
+     "nome": "Seguro agrícola"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-de-maquinas",
+     "nome": "Seguro de máquinas"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-de-tratores",
+     "nome": "Seguro de tratores"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-de-colheitadeiras",
+     "nome": "Seguro de colheitadeiras"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-de-veiculos",
+     "nome": "Seguro de veículos"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-patrimonial",
+     "nome": "Seguro patrimonial"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.seguro-de-vida-de-funcionarios",
+     "nome": "Seguro de vida de funcionários"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.franquias",
+     "nome": "Franquias"
+    },
+    {
+     "arq": false,
+     "id": "seguros-e-protecao.assistencia-e-rastreamento",
+     "nome": "Assistência e rastreamento"
+    }
+   ]
+  },
+  "tecnologia-e-agricultura-de-precisao": {
+   "area": "Tecnologia e agricultura de precisão",
+   "arq": false,
+   "id": "tecnologia-e-agricultura-de-precisao",
+   "natureza": "Despesa",
+   "nome": "Tecnologia e agricultura de precisão",
+   "ordem": 24,
+   "subs": [
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.gps",
+     "nome": "GPS"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.starfire",
+     "nome": "StarFire"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.monitores-john-deere",
+     "nome": "Monitores John Deere"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.piloto-automatico",
+     "nome": "Piloto automático"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.antenas",
+     "nome": "Antenas"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.receptores",
+     "nome": "Receptores"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.sensores",
+     "nome": "Sensores"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.licencas-de-software",
+     "nome": "Licenças de software"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.john-deere-operations-center",
+     "nome": "John Deere Operations Center"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.jdlink",
+     "nome": "JDLink"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.mapas-de-aplicacao",
+     "nome": "Mapas de aplicação"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.imagens-de-satelite",
+     "nome": "Imagens de satélite"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.drones",
+     "nome": "Drones"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.manutencao-eletronica",
+     "nome": "Manutenção eletrônica"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.pecas-eletronicas",
+     "nome": "Peças eletrônicas"
+    },
+    {
+     "arq": false,
+     "id": "tecnologia-e-agricultura-de-precisao.internet-rural",
+     "nome": "Internet rural"
+    }
+   ]
+  },
+  "compras-gerais-e-materiais": {
+   "area": "Compras gerais e materiais",
+   "arq": false,
+   "id": "compras-gerais-e-materiais",
+   "natureza": "Despesa",
+   "nome": "Compras gerais e materiais",
+   "ordem": 25,
+   "subs": [
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.ferramentas",
+     "nome": "Ferramentas"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.parafusadeiras",
+     "nome": "Parafusadeiras"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.furadeiras",
+     "nome": "Furadeiras"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.esmerilhadeiras",
+     "nome": "Esmerilhadeiras"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.soldadoras",
+     "nome": "Soldadoras"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.discos-de-corte",
+     "nome": "Discos de corte"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.parafusos",
+     "nome": "Parafusos"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.porcas",
+     "nome": "Porcas"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.arruelas",
+     "nome": "Arruelas"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.pregos",
+     "nome": "Pregos"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.madeiras",
+     "nome": "Madeiras"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.tintas",
+     "nome": "Tintas"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.solventes",
+     "nome": "Solventes"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.produtos-de-limpeza",
+     "nome": "Produtos de limpeza"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.materiais-hidraulicos",
+     "nome": "Materiais hidráulicos"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.materiais-eletricos",
+     "nome": "Materiais elétricos"
+    },
+    {
+     "arq": false,
+     "id": "compras-gerais-e-materiais.equipamentos-de-protecao",
+     "nome": "Equipamentos de proteção"
+    }
+   ]
+  },
+  "despesas-pessoais": {
+   "area": "Despesas pessoais",
+   "arq": false,
+   "id": "despesas-pessoais",
+   "natureza": "Pessoal",
+   "nome": "Despesas pessoais",
+   "ordem": 26,
+   "subs": [
+    {
+     "arq": false,
+     "id": "despesas-pessoais.alimentacao-pessoal",
+     "nome": "Alimentação pessoal"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.supermercado",
+     "nome": "Supermercado"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.restaurantes",
+     "nome": "Restaurantes"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.vestuario",
+     "nome": "Vestuário"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.farmacia",
+     "nome": "Farmácia"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.viagens",
+     "nome": "Viagens"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.hospedagem",
+     "nome": "Hospedagem"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.lazer",
+     "nome": "Lazer"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.compras-pessoais",
+     "nome": "Compras pessoais"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.assinaturas-pessoais",
+     "nome": "Assinaturas pessoais"
+    },
+    {
+     "arq": false,
+     "id": "despesas-pessoais.despesas-familiares",
+     "nome": "Despesas familiares"
+    }
+   ]
+  },
+  "receitas-da-fazenda": {
+   "area": "Receitas da fazenda",
+   "arq": false,
+   "id": "receitas-da-fazenda",
+   "natureza": "Receita",
+   "nome": "Receitas da fazenda",
+   "ordem": 27,
+   "subs": [
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-soja",
+     "nome": "Venda de soja"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-milho",
+     "nome": "Venda de milho"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-outros-graos",
+     "nome": "Venda de outros grãos"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-animais",
+     "nome": "Venda de animais"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-leite",
+     "nome": "Venda de leite"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-feno",
+     "nome": "Venda de feno"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-silagem",
+     "nome": "Venda de silagem"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-sementes",
+     "nome": "Venda de sementes"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.arrendamento-recebido",
+     "nome": "Arrendamento recebido"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.prestacao-de-servicos",
+     "nome": "Prestação de serviços"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-maquinas",
+     "nome": "Venda de máquinas"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-implementos",
+     "nome": "Venda de implementos"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.venda-de-sucata",
+     "nome": "Venda de sucata"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.indenizacoes-de-seguro",
+     "nome": "Indenizações de seguro"
+    },
+    {
+     "arq": false,
+     "id": "receitas-da-fazenda.outras-receitas",
+     "nome": "Outras receitas"
+    },
+    {
+     "id": "receitas-da-fazenda.venda-de-terneiros",
+     "nome": "Venda de terneiros",
+     "arq": false
+    },
+    {
+     "id": "receitas-da-fazenda.venda-de-bois-gordos",
+     "nome": "Venda de bois gordos",
+     "arq": false
+    },
+    {
+     "id": "receitas-da-fazenda.venda-de-vacas",
+     "nome": "Venda de vacas",
+     "arq": false
+    },
+    {
+     "id": "receitas-da-fazenda.venda-de-touros",
+     "nome": "Venda de touros",
+     "arq": false
+    }
+   ]
+  },
+  "patrimonio-e-investimentos": {
+   "area": "Patrimônio e investimentos",
+   "arq": false,
+   "id": "patrimonio-e-investimentos",
+   "natureza": "Investimento",
+   "nome": "Patrimônio e investimentos",
+   "ordem": 28,
+   "subs": [
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-terras",
+     "nome": "Compra de terras"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-tratores",
+     "nome": "Compra de tratores"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-colheitadeiras",
+     "nome": "Compra de colheitadeiras"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-plantadeiras",
+     "nome": "Compra de plantadeiras"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-caminhoes",
+     "nome": "Compra de caminhões"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-veiculos",
+     "nome": "Compra de veículos"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.construcao-de-galpoes",
+     "nome": "Construção de galpões"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.construcao-de-silos",
+     "nome": "Construção de silos"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.construcao-de-currais",
+     "nome": "Construção de currais"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.compra-de-equipamentos",
+     "nome": "Compra de equipamentos"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.melhorias-permanentes",
+     "nome": "Melhorias permanentes"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.irrigacao",
+     "nome": "Irrigação"
+    },
+    {
+     "arq": false,
+     "id": "patrimonio-e-investimentos.sistemas-de-energia-solar",
+     "nome": "Sistemas de energia solar"
+    }
+   ]
+  },
+  "dividas": {
+   "area": "Dívidas",
+   "arq": false,
+   "id": "dividas",
+   "natureza": "Dívida",
+   "nome": "Dívidas",
+   "ordem": 29,
+   "subs": [
+    {
+     "arq": false,
+     "id": "dividas.principal",
+     "nome": "Amortização do principal"
+    },
+    {
+     "id": "dividas.financiamento-de-maquinas",
+     "nome": "Financiamento de máquinas",
+     "arq": false
+    },
+    {
+     "id": "dividas.financiamento-de-veiculos",
+     "nome": "Financiamento de veículos",
+     "arq": false
+    },
+    {
+     "id": "dividas.credito-rural",
+     "nome": "Crédito rural",
+     "arq": false
+    },
+    {
+     "id": "dividas.cpr",
+     "nome": "CPR",
+     "arq": false
+    },
+    {
+     "id": "dividas.parcelamentos",
+     "nome": "Parcelamentos",
+     "arq": false
+    },
+    {
+     "id": "dividas.emprestimos",
+     "nome": "Empréstimos",
+     "arq": false
+    }
+   ]
+  },
+  "outros": {
+   "id": "outros",
+   "area": "Outros",
+   "nome": "Outros",
+   "natureza": "Despesa",
+   "ordem": 30,
+   "arq": false,
+   "subs": [
+    {
+     "id": "outros.despesa-extra",
+     "nome": "Despesa extra",
+     "arq": false
+    }
+   ]
+  }
+ },
+ "propriedades": {
+  "itu-mirim": {
+   "id": "itu-mirim",
+   "nome": "Itu Mirim"
+  },
+  "candida-vargas": {
+   "id": "candida-vargas",
+   "nome": "Cândida Vargas"
+  },
+  "monoel-de-freitas": {
+   "id": "monoel-de-freitas",
+   "nome": "Monoel de Freitas"
+  }
+ },
+ "safras": {
+  "safra-2026-2027": {
+   "id": "safra-2026-2027",
+   "nome": "Safra 2026/2027",
+   "status": "andamento"
+  }
+ }
+}

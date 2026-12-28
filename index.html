@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icones/icone-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0a2014">
+<link rel="stylesheet" href="/site.css">
+<title>Gestão de Granja: controle do dinheiro da fazenda</title>
+<meta name="description" content="Gastos, estoque, lavoura e máquinas da fazenda num lugar só. Veja para onde foi o dinheiro e se cada talhão vale a pena.">
+<meta property="og:title" content="Gestão de Granja"><meta property="og:description" content="O dinheiro da fazenda, às claras."><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+</head>
+<body>
+<div class="hero"><header class="larg"><a class="marca" href="/"><svg viewBox="0 0 160 84" aria-hidden="true"><path d="M46 46a34 34 0 0 1 68 0z" fill="#ecbf55"/><path d="M6 60c40-26 108-26 148 0-46-12-102-12-148 0z" fill="#8ccb58"/><path d="M22 66c34-9 82-9 116 0L92 82c-4-6-20-6-24 0z" fill="#3f8d42"/></svg><span data-nome>Gestão de Granja</span></a><a class="bt v" href="/entrar">Entrar</a></header>
+<div class="larg txt"><h1>O dinheiro da fazenda, às claras.</h1><p>Do parafuso à compra de terra: quanto saiu, para quem foi e em que talhão foi parar.</p><div class="fila"><a class="bt lima" href="/entrar">Entrar</a><a class="bt v" href="/entrar?criar=1" data-aberto hidden>Criar conta</a><a class="bt v" href="#como">Ver como funciona</a></div></div></div>
+<main>
+<section class="sec" id="como"><div class="larg"><h2>Uma compra, três respostas.</h2><p class="abre">Você lança a nota uma vez. O sistema separa o que é dinheiro, o que é estoque e o que é custo da lavoura, sem contar nada duas vezes.</p>
+<div class="visoes"><div><h3>Quanto saiu do bolso</h3><p>A compra vira um gasto só, com parcelas, vencimento e para quem foi pago.</p></div><div><h3>Quanto sobrou no galpão</h3><p>Cada item entra no estoque com lote, validade e custo médio.</p></div><div><h3>Quanto custou o talhão</h3><p>O adubo só pesa no talhão quando é usado nele, pela quantidade certa.</p></div></div></div></section>
+<section class="sec" style="background:#fff"><div class="larg">
+<div class="tela"><div><h2>Abra o talhão e veja a conta inteira.</h2><p>Semente, adubo, defensivo, máquina, mão de obra e arrendamento. Por hectare e por saca, com a origem de cada valor a um toque.</p></div><figure><img src="/img/talhao.webp" width="1200" height="760" loading="lazy" alt="Demonstrativo de um talhão com custo por hectare e por saca"><figcaption>Tela real, com dados de exemplo.</figcaption></figure></div>
+<div class="tela inv"><div><h2>Saiba antes se o dinheiro vai faltar.</h2><p>O fluxo previsto junta saldo, contas a pagar, gastos fixos e vendas. Você testa uma compra antes de fechar o negócio.</p></div><figure><img src="/img/fluxo.webp" width="1200" height="760" loading="lazy" alt="Previsão do saldo dos próximos meses"><figcaption>Tela real, com dados de exemplo.</figcaption></figure></div>
+</div></section>
+<section class="sec escuro"><div class="larg"><h2>Cada pessoa vê só o que precisa.</h2><p class="abre">O dono convida pelo e-mail e escolhe o acesso.</p><ul class="lista"><li><b>Dono</b>Vê e muda tudo, até os gastos pessoais.</li><li><b>Gerente</b>Cuida do dia a dia e do financeiro, sem os gastos pessoais.</li><li><b>Funcionário</b>Registra operações, abastecimento e estoque. Não abre contas, salários nem dívidas.</li><li><b>Contador</b>Consulta e baixa relatórios, sem mudar nada.</li></ul></div></section>
+<section class="sec"><div class="larg"><h2 style="margin-bottom:32px">Perguntas comuns</h2>
+<details><summary>Funciona no celular?</summary><p>Sim. Abra no navegador e escolha “Adicionar à tela de início”. Ele passa a abrir como um aplicativo.</p></details>
+<details><summary>E sem internet, no meio da lavoura?</summary><p>Depois do primeiro acesso naquele aparelho, ele abre sem internet. O que você registrar sobe sozinho quando a conexão voltar.</p></details>
+<details><summary>Ele paga minhas contas?</summary><p>Não. O sistema registra e avisa. Pagamentos continuam no aplicativo do seu banco, e nenhuma senha de banco é pedida.</p></details>
+<details><summary>Substitui o contador?</summary><p>Não. Ele deixa tudo organizado e gera o livro caixa e outros relatórios para o contador trabalhar.</p></details>
+<details><summary>Consigo tirar meus dados daqui?</summary><p>Sim. Dá para baixar tudo em Excel ou numa cópia completa, e o dono pode excluir a fazenda inteira quando quiser.</p></details>
+</div></section></main>
+<footer><div class="larg"><span class="marca"><svg viewBox="0 0 160 84" aria-hidden="true"><path d="M46 46a34 34 0 0 1 68 0z" fill="#ecbf55"/><path d="M6 60c40-26 108-26 148 0-46-12-102-12-148 0z" fill="#8ccb58"/><path d="M22 66c34-9 82-9 116 0L92 82c-4-6-20-6-24 0z" fill="#3f8d42"/></svg><span data-nome>Gestão de Granja</span></span><a href="/termos">Termos de uso</a><a href="/privacidade">Privacidade</a><a data-contato href="/privacidade">Contato</a></div></footer>
+<script src="/config.js"></script><script src="/capa.js"></script>
+</body></html>
